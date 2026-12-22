@@ -11,3 +11,5 @@ App Store Connect に登録する URL（公開後）:
 
 AdMob の `app-ads.txt` はドメインのルート（`https://rgbc5skmy2-dot.github.io/app-ads.txt`）に置く。
 Lumap と同じ AdMob アカウントなら、すでに置いてあるものがそのまま使える。
+
+**文面はアプリ内（`Tabikan/src/legal.ts`）と同じ。直すときは両方直すこと。**
